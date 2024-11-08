@@ -1,5 +1,3 @@
-# Fluxo de Seleção de Estudos para Revisão Sistemática (Protocolo PRISMA)
-
 Este documento apresenta uma explicação detalhada do fluxograma de triagem e seleção de estudos para revisão sistemática, conforme o protocolo PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses). O protocolo PRISMA é amplamente utilizado para organizar e documentar o processo de inclusão e exclusão de artigos de forma transparente e reprodutível.
 
 ![Fluxograma PRISMA](https://github.com/CyberLabX/SLR/blob/main/PRISMA.png)
